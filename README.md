@@ -56,6 +56,10 @@
 
 如果你有搭建自己知识库的想法，[Obsidian](https://obsidian.md/) 或者 [Notion](https://www.notion.com/) 显然是更好的选择，如果想要更加漂亮的UI，也可以选择 [妙言](https://miaoyan.app/) 或者 [Markdown Preview](https://markdownpreview.app/)
 
+如果你使用的是Xcode27 RC 以上的版本，实际上Xcode 自己也可以对md 进行编辑
+
+不过综合下来 [Typora](https://typora.io/) 确实还是最轻量好用的版本
+
 ### Git版本控制
 
 [Git](https://git-scm.com/) 仓库版本管理可以说是Agent 时代非常重要的一部分，通过管理你的工作让Agent不至于直接把你之前的工作清零
@@ -67,6 +71,8 @@
 同时，对于 [GitHub](https://github.com/) 的学习也是非常必要的，这是多人协作的基石
 
 [GitHub 入门](https://github.com/skills/introduction-to-github)
+
+你的Xcode 本身也是有git 相关操作的，在git 的基础完成后，除了一些GUI 工具，也可以考虑使用Xcode来进行git 操作（但是不建议，因为太难用了）
 
 
 
