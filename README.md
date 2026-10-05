@@ -72,6 +72,8 @@
 
 [GitHub 入门](https://github.com/skills/introduction-to-github)
 
+当然也可以参考这个视频，更加全面：[【一个视频学会 Git + GitHub：AI 编程必不可少的两个工具】](https://www.bilibili.com/video/BV1LwHv6LEYz/?share_source=copy_web&vd_source=fb5d66e534ab71bb9575a728199792ff)
+
 你的Xcode 本身也是有git 相关操作的，在git 的基础完成后，除了一些GUI 工具，也可以考虑使用Xcode来进行git 操作（但是不建议，因为太难用了）
 
 
