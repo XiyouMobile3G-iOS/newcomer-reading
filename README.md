@@ -10,7 +10,7 @@
 
 在正式开始之前，我想讲讲 [Apple 开发者](https://developer.apple.com/) 这个职位对我个人而言到底意味着什么
 
-前CEO [tim cook](https://www.apple.com/leadership/tim-cook/) 在最后一次 [WWDC](https://developer.apple.com/wwdc/) 演讲中这样说到：
+前CEO [Tim Cook](https://www.apple.com/leadership/tim-cook/) 在最后一次 [WWDC](https://developer.apple.com/wwdc/) 演讲中这样说到：
 
 
 
@@ -78,7 +78,7 @@
 
 
 
-### 科学上网
+### 科学上网🛜
 
 不说什么，也不敢多说
 
@@ -89,6 +89,24 @@
 这里只给出一个比较好的[自用节点](https://buy.cloudss.org/aff.php?aff=10358)
 
 和一个[IP 检测工具](https://net.coffee/)（可以测试你的节点是否纯净好用）
+
+### AI订阅方案
+
+对于各家的AI订阅来说，最难的莫过于怎么把钱给他
+
+给钱给他们的第一件事是，应该让他们最起码认识你，即有各家的账号
+
+账号的注册建议看到这里的孩子们立刻放下手头的一切问题，看看你是否有一个谷歌的账号，如果没有，那请速度去注册或者购买一个，如果有，请确认你的谷歌账号的地区和身份问题
+
+目前来说，使用苹果礼品卡仍然是一个优秀的方案
+
+你所需要的只是一个美区的ID和一个可以国际使用的卡（例如visa或者万事达，推荐各家银行办理学生信用卡）
+
+然后在[苹果礼品卡的官网](https://www.apple.com/shop/gift-cards)使用**游客身份**，注意是**游客身份！！！**进行购买即可
+
+对于一些不想这么麻烦的同学，代充同样也是一个比较合适的选择，在这里推荐一个还算不错的代充：[WStorm AI](https://wstormai.store/?ref=QLWNF6)
+
+
 
 ### Mac使用
 
@@ -149,6 +167,26 @@ Apple开发不用Mac 是不大可能的，这里给出了一些mac 的基本使�
 例如 `NSObject` 属于 Next Step 公司，此类为从该公司继承的类（所有 `NS` 开头的类名同样）
 
 `CALayer`，`CFData` 则分别属于 Core Animation 和 Core Foundation 框架
+
+### Agent使用
+
+对于大部分人来说，可能命令行是一个比较不错的选择，但是随着订阅方案和平台的增加，agent协作的能力实际上是很能在原生的终端得到充分发挥的。
+
+ADE在26年呈现了一个百花齐放的态势，这里推荐几个比较好的ADE和适合多agent使用的终端
+
+#### ADE
+
+- [Lody](https://lody.ai/login?ref=d79d5e36f8564814b457d4a147efdc1b)：跨端多 Agent 协作工作台，支持接入自有 Coding Agent、Git Worktree 并行隔离、多端实时同步与 GitHub PR 联动
+- [Orca](https://orca.dev/)：Stably AI 开源的 Agent 开发环境，提供 Worktree 隔离、多 Agent 编排、内置浏览器预览与 Diff 审查
+- [Multica](https://multica.ai/)：开源团队级 Agent 工作台，以任务看板形式向不同 Agent 分派任务，支持沉淀可复用 Skills 与自托管
+
+#### 终端类 ADE
+
+- [Prowl](https://prowl.onev.cat/)：面向 Coding Agent 的 macOS 原生终端环境，支持多标签、分屏与 Worktree 并行管理多个 Agent 会话
+- [Rex](https://www.superlogical.com/rex/)：Superlogical 打造的原生 macOS 终端，内置后台多路复用服务，专注于持久化与编排多个 Agent 会话
+- [Tern](https://stencil.so/tern)：Stencil Labs 用 Rust 打造的原生终端工作区，支持后台会话持久化、跨设备同步以及在终端内渲染原生交互面板
+- [Herdr](https://herdr.dev/)：开源多 Agent 终端运行时与多路复用器，可实时识别 Agent 状态（运行/待确认/完成），并支持 Agent 通过 CLI 互相调度
+- [Otty](https://otty.sh/)：appmakes（Typora 团队）打造的原生 GPU 加速终端，面向 Agent 工作流提供状态监控、历史会话检索、会话 Fork 与提示词队列
 
 
 
